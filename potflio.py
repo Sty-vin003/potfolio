@@ -566,7 +566,7 @@ client_projects = [
     {
         "name": "THERAPY CENTRE WEBSITE",
         "description": "A full-featured online website for a therapy centre",
-        "url": "https://kazimind-website-1.onrender.com",
+        "url": "https://kazimind.com",
         "technologies": ["php", "database / postgres", "javascript", "APIs", "mailer", "git/github"]
     },
     {
@@ -574,6 +574,12 @@ client_projects = [
         "description": "a very asthetic website for a consultacy firm with all relevant content",
         "url": "https://bellwickllp.com",
         "technologies": ["mailer", "javascript", "git/github", "php"]
+    },
+    {
+        "name": "Second Portfolio Website",
+        "description": "A second portfolio website for showcasing projects and skills.",
+        "url": "https://stevenmachariaportfolio.vercel.app/",
+        "technologies": ["Next.js", "React", "JavaScript", "CSS", "Vercel"]
     }
 ]
 
